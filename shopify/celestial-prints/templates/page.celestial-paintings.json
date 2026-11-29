@@ -510,6 +510,41 @@
         "padding_bottom": 28
       }
     },
+    "nights": {
+      "type": "rich-text",
+      "blocks": {
+        "cap": {
+          "type": "caption",
+          "settings": {
+            "caption": "Not two nights",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "One chart, not two nights",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Two night skies on one sheet, two dates and two places, are not on these listings. These four paintings stay one chart each.</p>"
+          }
+        }
+      },
+      "block_order": ["cap", "heading", "text"],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
     "photos": {
       "type": "rich-text",
       "blocks": {
@@ -581,5 +616,5 @@
       }
     }
   },
-  "order": ["banner", "charts", "pair", "paper", "sheets", "material", "dated", "acrylic", "face", "sky", "year", "signs", "couple", "main", "photos", "paintings"]
+  "order": ["banner", "charts", "pair", "paper", "sheets", "material", "dated", "acrylic", "face", "sky", "year", "signs", "couple", "nights", "main", "photos", "paintings"]
 }
