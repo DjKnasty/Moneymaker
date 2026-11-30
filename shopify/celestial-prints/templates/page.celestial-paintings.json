@@ -22,7 +22,10 @@
           }
         }
       },
-      "block_order": ["text", "button"],
+      "block_order": [
+        "text",
+        "button"
+      ],
       "settings": {
         "image": "shopify://shop_images/moon-phases-mockup.jpg",
         "image_2": "shopify://shop_images/solar-system-mockup.jpg",
@@ -62,7 +65,10 @@
           }
         }
       },
-      "block_order": ["moon", "solar"],
+      "block_order": [
+        "moon",
+        "solar"
+      ],
       "settings": {
         "title": "Moon Phase and the solar system",
         "heading_size": "h2",
@@ -104,7 +110,10 @@
           }
         }
       },
-      "block_order": ["ursa", "orion"],
+      "block_order": [
+        "ursa",
+        "orion"
+      ],
       "settings": {
         "title": "Ursa Major and Orion",
         "heading_size": "h2",
@@ -158,7 +167,12 @@
           }
         }
       },
-      "block_order": ["cap", "heading", "text", "button"],
+      "block_order": [
+        "cap",
+        "heading",
+        "text",
+        "button"
+      ],
       "settings": {
         "desktop_content_position": "center",
         "content_alignment": "center",
@@ -166,6 +180,41 @@
         "full_width": true,
         "padding_top": 36,
         "padding_bottom": 28
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 12
+      }
+    },
+    "paintings": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "The paintings",
+        "heading_size": "h2",
+        "description": "<p>Four paintings, printed on demand. No stock held.</p>",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "celestial-paintings",
+        "products_to_show": 4,
+        "columns_desktop": 2,
+        "color_scheme": "scheme-2",
+        "full_width": false,
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "swipe_on_mobile": false,
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "1",
+        "padding_top": 28,
+        "padding_bottom": 48
       }
     },
     "sheets": {
@@ -212,7 +261,12 @@
           }
         }
       },
-      "block_order": ["moon", "ursa", "orion", "solar"],
+      "block_order": [
+        "moon",
+        "ursa",
+        "orion",
+        "solar"
+      ],
       "settings": {
         "title": "The sheet you receive",
         "heading_size": "h2",
@@ -228,6 +282,45 @@
         "swipe_on_mobile": false,
         "padding_top": 36,
         "padding_bottom": 12
+      }
+    },
+    "photos": {
+      "type": "rich-text",
+      "blocks": {
+        "cap": {
+          "type": "caption",
+          "settings": {
+            "caption": "The photos below",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "The frame is not included",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The four photos below show a frame so you can see the sheet on a wall. You receive the unframed 18 by 24 inch sheet. It is printed after you order it and ships in a rigid tube.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "cap",
+        "heading",
+        "text"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 36,
+        "padding_bottom": 28
       }
     },
     "material": {
@@ -255,7 +348,11 @@
           }
         }
       },
-      "block_order": ["cap", "heading", "text"],
+      "block_order": [
+        "cap",
+        "heading",
+        "text"
+      ],
       "settings": {
         "desktop_content_position": "center",
         "content_alignment": "center",
@@ -290,7 +387,11 @@
           }
         }
       },
-      "block_order": ["cap", "heading", "text"],
+      "block_order": [
+        "cap",
+        "heading",
+        "text"
+      ],
       "settings": {
         "desktop_content_position": "center",
         "content_alignment": "center",
@@ -325,7 +426,11 @@
           }
         }
       },
-      "block_order": ["cap", "heading", "text"],
+      "block_order": [
+        "cap",
+        "heading",
+        "text"
+      ],
       "settings": {
         "desktop_content_position": "center",
         "content_alignment": "center",
@@ -360,7 +465,11 @@
           }
         }
       },
-      "block_order": ["cap", "heading", "text"],
+      "block_order": [
+        "cap",
+        "heading",
+        "text"
+      ],
       "settings": {
         "desktop_content_position": "center",
         "content_alignment": "center",
@@ -395,7 +504,11 @@
           }
         }
       },
-      "block_order": ["cap", "heading", "text"],
+      "block_order": [
+        "cap",
+        "heading",
+        "text"
+      ],
       "settings": {
         "desktop_content_position": "center",
         "content_alignment": "center",
@@ -430,7 +543,11 @@
           }
         }
       },
-      "block_order": ["cap", "heading", "text"],
+      "block_order": [
+        "cap",
+        "heading",
+        "text"
+      ],
       "settings": {
         "desktop_content_position": "center",
         "content_alignment": "center",
@@ -465,7 +582,11 @@
           }
         }
       },
-      "block_order": ["cap", "heading", "text"],
+      "block_order": [
+        "cap",
+        "heading",
+        "text"
+      ],
       "settings": {
         "desktop_content_position": "center",
         "content_alignment": "center",
@@ -500,7 +621,11 @@
           }
         }
       },
-      "block_order": ["cap", "heading", "text"],
+      "block_order": [
+        "cap",
+        "heading",
+        "text"
+      ],
       "settings": {
         "desktop_content_position": "center",
         "content_alignment": "center",
@@ -535,7 +660,11 @@
           }
         }
       },
-      "block_order": ["cap", "heading", "text"],
+      "block_order": [
+        "cap",
+        "heading",
+        "text"
+      ],
       "settings": {
         "desktop_content_position": "center",
         "content_alignment": "center",
@@ -545,13 +674,13 @@
         "padding_bottom": 28
       }
     },
-    "photos": {
+    "disc": {
       "type": "rich-text",
       "blocks": {
         "cap": {
           "type": "caption",
           "settings": {
-            "caption": "The photos below",
+            "caption": "Not a planisphere",
             "text_style": "caption-with-letter-spacing",
             "text_size": "medium"
           }
@@ -559,18 +688,22 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "The frame is not included",
+            "heading": "Single figures, not a planisphere",
             "heading_size": "h2"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "<p>The four photos below show a frame so you can see the sheet on a wall. You receive the unframed 18 by 24 inch sheet. It is printed after you order it and ships in a rigid tube.</p>"
+            "text": "<p>A framed planisphere, one disc of the night sky, is not on these listings. Ursa Major and Orion stay single figures.</p>"
           }
         }
       },
-      "block_order": ["cap", "heading", "text"],
+      "block_order": [
+        "cap",
+        "heading",
+        "text"
+      ],
       "settings": {
         "desktop_content_position": "center",
         "content_alignment": "center",
@@ -579,42 +712,26 @@
         "padding_top": 36,
         "padding_bottom": 28
       }
-    },
-    "main": {
-      "type": "main-page",
-      "settings": {
-        "padding_top": 28,
-        "padding_bottom": 12
-      }
-    },
-    "paintings": {
-      "type": "featured-collection",
-      "settings": {
-        "title": "The paintings",
-        "heading_size": "h2",
-        "description": "<p>Four paintings, printed on demand. No stock held.</p>",
-        "show_description": false,
-        "description_style": "body",
-        "collection": "celestial-paintings",
-        "products_to_show": 4,
-        "columns_desktop": 2,
-        "color_scheme": "scheme-2",
-        "full_width": false,
-        "show_view_all": false,
-        "view_all_style": "solid",
-        "enable_desktop_slider": false,
-        "swipe_on_mobile": false,
-        "image_ratio": "portrait",
-        "image_shape": "default",
-        "show_secondary_image": false,
-        "show_vendor": false,
-        "show_rating": false,
-        "quick_add": "none",
-        "columns_mobile": "1",
-        "padding_top": 28,
-        "padding_bottom": 48
-      }
     }
   },
-  "order": ["banner", "charts", "pair", "paper", "sheets", "material", "dated", "acrylic", "face", "sky", "year", "signs", "couple", "nights", "main", "photos", "paintings"]
+  "order": [
+    "banner",
+    "charts",
+    "pair",
+    "paper",
+    "sheets",
+    "material",
+    "dated",
+    "acrylic",
+    "face",
+    "sky",
+    "year",
+    "signs",
+    "couple",
+    "nights",
+    "disc",
+    "main",
+    "photos",
+    "paintings"
+  ]
 }
