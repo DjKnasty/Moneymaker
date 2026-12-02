@@ -1,0 +1,5 @@
+# Celestial paintings page — 2026-12-02
+
+The live page on `bhaeqw-9z` still shows Dawn's placeholder banner. This run did not copy a theme and did not write one. Unpublished theme `188699902267` ("Dawn - Celestial page draft") is still the Nov 30 file, checksum `c968330e7cdf952ee74af8ba33fd9f63`, and a preview still shows the planisphere line between the two-nights line and the page title. The Dec 1 demand note is now on `origin/main` and says it does not name a sixteenth painting, so no new absence line was added. The 2026 dark moon calendar stays under the year-calendar line, the circular color chart stays under the custom star-map job, and the family moon poster was not given a line because it uses NASA imagery. The live theme was not written, no price was changed, and nothing was published. NightLens was not edited. Product sentences for the Moon Phase chart, for a public-domain line on Orion and the solar system, and for one added public-domain sentence on Ursa Major are in the repo and were not sent.
+
+Record: `shopify/celestial-prints/PAINTINGS.md`. Morning note: `morning-reports/precheck-2026-12-02-store-builder.md`.
