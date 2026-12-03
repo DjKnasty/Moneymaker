@@ -1,0 +1,21 @@
+== PV threshold 50
+BLACKOUT: launch 12-02 11:10 @3.96e-05; early flag 12-02 11:20 @0.000174 (score 55: 5m vol 4.9x hour avg, 1h vol 2.0x 6h avg, 1h vol $284K, h1 +339%, m15 +339%); live alert 12-02 16:06 @0.000316; lead 287 min; alert px vs flag px +82%; peak 0.000443 = +155% from flag; max6h +155% FP=False
+FI: launch 11-30 19:55 @4.54e-05; early flag 11-30 20:05 @0.000154 (score 65: 5m vol 11.3x hour avg, 1h vol 2.0x 6h avg, 1h vol $221K, h1 +238%, m15 +238%, at/near 1h high); live alert 12-01 08:15 @0.00101; lead 730 min; alert px vs flag px +554%; peak 0.00192 = +1148% from flag; max6h +579% FP=False
+WEIRDCORE: launch 12-01 05:35 @3.13e-05; early flag 12-01 06:10 @3.84e-05 (score 60: 5m vol 2.7x hour avg, 1h vol 2.0x 6h avg, h1 +23%, m15 +84%, at/near 1h high); live alert 12-01 14:23 @0.000195; lead 494 min; alert px vs flag px +407%; peak 0.000514 = +1239% from flag; max6h +449% FP=False
+Jellykit: launch 12-02 02:45 @2.91e-05; early flag 12-02 03:10 @4.36e-05 (score 59: 5m vol 1.6x, 1h vol 2.0x 6h avg, 1h vol $79K, h1 +50%, m15 +25%, at/near 1h high); live alert 12-02 06:15 @0.000912; lead 185 min; alert px vs flag px +1992%; peak 0.00158 = +3526% from flag; max6h +3526% FP=False
+sample coins=46 flagged_coins=43 flags=43 hit+100%/6h=23 hit+50%-before-stop=27 stop(-30% first)=7 neither=9 | live-style: -15% before +20% = 10/43
+ALL eligible 5m points (base rate): n=3091 +100%/6h=25% stop30-first=46% stop15-before+20=45%
+score 0-30: n=1878 +100%/6h=22% stop30-first=52% stop15-before+20=53%
+score 30-45: n=464 +100%/6h=29% stop30-first=49% stop15-before+20=45%
+score 45-55: n=347 +100%/6h=31% stop30-first=22% stop15-before+20=18%
+score 55-65: n=168 +100%/6h=33% stop30-first=18% stop15-before+20=16%
+score 65-100: n=78 +100%/6h=51% stop30-first=28% stop15-before+20=21%
+age (10, 60)min: n=419 +100%/6h=44% stop30-first=28% stop15-before+20=22%
+  age (10, 60) & score>=55: n=197 +100%/6h=36% stop30-first=15% stop15-before+20=14%
+age (60, 240)min: n=977 +100%/6h=29% stop30-first=34% stop15-before+20=35%
+  age (60, 240) & score>=55: n=36 +100%/6h=61% stop30-first=39% stop15-before+20=25%
+age (240, 1440)min: n=1691 +100%/6h=19% stop30-first=58% stop15-before+20=56%
+  age (240, 1440) & score>=55: n=13 +100%/6h=15% stop30-first=77% stop15-before+20=54%
+first eligible point per coin (no score): n=46 +100%/6h=54% stop30-first=15% stop15-before+20=22%
+first score>=50 flag per coin: n=43 +100%/6h=53% stop30-first=16% stop15-before+20=23%
+flag==first eligible: 32

@@ -13,3 +13,12 @@ STOP
 __pycache__/
 *.pyc
 *.pyo
+early_shadow.jsonl
+early_state.json
+early_state.tmp
+early_lane.log
+early_lane.pid
+early_wrapper.pid
+EARLY_STOP
+early/bt_cache/
+early/*.log
