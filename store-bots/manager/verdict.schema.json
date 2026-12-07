@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Store Director verdict",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "reviewer",
+    "run_date",
+    "slot",
+    "rules",
+    "needs_thomas_approval",
+    "overall"
+  ],
+  "properties": {
+    "reviewer": { "const": "Store Director" },
+    "run_date": { "type": "string" },
+    "slot": { "enum": ["am", "pm"] },
+    "overall": { "enum": ["pass", "fail"] },
+    "needs_thomas_approval": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" }
+    },
+    "rules": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "rule", "result", "notes"],
+        "properties": {
+          "id": { "type": "string" },
+          "rule": { "type": "string" },
+          "result": { "enum": ["pass", "fail"] },
+          "notes": { "type": "string" }
+        }
+      }
+    }
+  }
+}

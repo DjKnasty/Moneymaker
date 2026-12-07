@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Upload output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "mode",
+    "source",
+    "applied",
+    "reason",
+    "publish",
+    "sales_channels",
+    "candidates"
+  ],
+  "properties": {
+    "mode": { "enum": ["dry_run", "applied"] },
+    "source": { "enum": ["incoming", "next"] },
+    "applied": { "type": "boolean" },
+    "reason": { "type": "string" },
+    "publish": { "const": false },
+    "sales_channels": { "type": "array" },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "design_id",
+          "product",
+          "pricing_source",
+          "figures_are_placeholders",
+          "profit_passes_minimum",
+          "eligible",
+          "sent",
+          "reason",
+          "shopify_payload",
+          "printify_payload",
+          "shopify_status"
+        ],
+        "properties": {
+          "design_id": { "type": "string" },
+          "product": { "type": "string" },
+          "pricing_source": { "type": "string" },
+          "figures_are_placeholders": { "type": "boolean" },
+          "profit_passes_minimum": { "type": "boolean" },
+          "eligible": { "type": "boolean" },
+          "sent": { "type": "boolean" },
+          "reason": { "type": "string" },
+          "shopify_payload": { "type": "string" },
+          "printify_payload": { "type": "string" },
+          "shopify_status": { "const": "draft" }
+        }
+      }
+    }
+  }
+}
