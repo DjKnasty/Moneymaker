@@ -1,0 +1,60 @@
+{
+  "mode": "dry_run",
+  "live_fetch": false,
+  "method": "structures_only",
+  "listing_text_stored": false,
+  "listing_images_stored": false,
+  "audience": "middle-aged and older women",
+  "observation": "Dry-run seed of layout and phrasing structures. A live pass opens the source URLs, writes structures only, and stores no listing title, slogan, or image.",
+  "sources": [
+    {
+      "url": "https://trends.google.com/trends/explore?geo=US&q=inspirational%20wall%20art",
+      "kind": "public_trend_index",
+      "used_for": "Category demand for encouraging wall art. No query result text is stored."
+    },
+    {
+      "url": "https://www.etsy.com/c/home-and-living/home-decor/wall-decor/wall-hangings/prints",
+      "kind": "public_category",
+      "used_for": "Wall-print category page. Individual listing art and titles are out of scope."
+    },
+    {
+      "url": "https://www.etsy.com/search?q=feel%20good%20gift%20for%20her",
+      "kind": "public_search",
+      "used_for": "Gift-oriented feel-good print search. Individual listing art and titles are out of scope."
+    }
+  ],
+  "structures": [
+    {
+      "id": "quiet-morning",
+      "theme": "A calm start to the day, at home",
+      "layout_pattern": "One short line, centered, with wide empty margins on a warm paper ground",
+      "phrasing_structure": "[gentle claim about the morning] + [nothing else on the sheet]",
+      "palette_note": "Warm off-white ground and one dark ink color",
+      "products": ["poster", "mug_11oz"]
+    },
+    {
+      "id": "soft-landing",
+      "theme": "Home as a place to set the day down",
+      "layout_pattern": "Two short sentences stacked in the middle third, small type, no border",
+      "phrasing_structure": "[welcome verb] + [permission to pause]",
+      "palette_note": "Soft clay and cream, no metallic effect",
+      "products": ["poster", "mug_11oz"]
+    },
+    {
+      "id": "long-friendship",
+      "theme": "A long friendship, said plainly",
+      "layout_pattern": "A single line low on the sheet, like a caption under empty sky",
+      "phrasing_structure": "[we-statement about time] + [a plain noun for the gift]",
+      "palette_note": "Ink on warm white, no figures of people",
+      "products": ["poster", "mug_11oz"]
+    },
+    {
+      "id": "own-pace",
+      "theme": "Growing in season, without a hurry",
+      "layout_pattern": "Short line above a simple stem-and-leaf drawing that does not form a character",
+      "phrasing_structure": "[this season] + [an invitation to move at one's own pace]",
+      "palette_note": "Leaf green and paper, no mascot",
+      "products": ["poster", "mug_11oz"]
+    }
+  ]
+}

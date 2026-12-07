@@ -1,0 +1,18 @@
+{
+  "placeholder": true,
+  "comment": "Provider and variant ids stay empty until config/catalog.local.json sets them. Apply will not send while they are empty.",
+  "poster": {
+    "printify_name": "Matte Vertical Posters",
+    "blueprint_id": 282,
+    "blueprint_note": "Catalog id already recorded for this store's matte vertical posters in shopify/celestial-prints/PRODUCTS.md.",
+    "print_provider_id": null,
+    "variant_ids": []
+  },
+  "mug_11oz": {
+    "printify_name": "11oz mug",
+    "blueprint_id": null,
+    "blueprint_note": "Confirm the 11oz mug blueprint in the Printify catalog, then set it in catalog.local.json.",
+    "print_provider_id": null,
+    "variant_ids": []
+  }
+}

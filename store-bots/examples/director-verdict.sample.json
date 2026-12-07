@@ -1,0 +1,43 @@
+{
+  "reviewer": "Store Director",
+  "run_date": "2026-12-07",
+  "slot": "am",
+  "rules": [
+    {
+      "id": "ip_marks",
+      "rule": "No copyrighted or trademarked marks or characters.",
+      "result": "pass",
+      "notes": "No blocked mark in the sample wording."
+    },
+    {
+      "id": "profit",
+      "rule": "At least $5 profit after Printify production cost, shipping, and Shopify fees.",
+      "result": "pass",
+      "notes": "Placeholder pricing cleared the gate."
+    },
+    {
+      "id": "facebook_ads",
+      "rule": "Ads use Facebook placements only, on the owner-named Business ad account.",
+      "result": "pass",
+      "notes": "Facebook placements only, on Business ad account 1125685287022520."
+    },
+    {
+      "id": "branding",
+      "rule": "No Vintage Plate Co. branding on the art unless this job allows it.",
+      "result": "pass",
+      "notes": "Branding on the art is off."
+    },
+    {
+      "id": "drafts_only",
+      "rule": "Shopify drafts only. Nothing is published or added to a sales channel.",
+      "result": "pass",
+      "notes": "Nothing was sent. No sales channel was added."
+    }
+  ],
+  "needs_thomas_approval": [
+    "Publish any draft or add a sales channel.",
+    "Put branding on the art.",
+    "Look at the image pixels before publish."
+  ],
+  "overall": "pass"
+}

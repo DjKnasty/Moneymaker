@@ -1,0 +1,11 @@
+{
+  "platform": "facebook",
+  "ad_account_id": "1125685287022520",
+  "placements": [
+    "facebook_feed",
+    "facebook_stories",
+    "facebook_reels",
+    "facebook_marketplace"
+  ],
+  "notes": "Facebook placements only. This is the Business ad account the owner named for Vintage Plate Co. Budgets stay out of this repo."
+}
