@@ -199,3 +199,4 @@ Tokens, logins, and emails. Balances and the shop's real prices or costs. Put se
 Bots append one line under this heading when they start or finish. Newest line at the bottom.
 
 - 2026-12-07 — repo — Handoff note added on main. No sweep has run.
+- 2026-12-07 06:00 ET — store-director — finished: First sweep; nothing to upload; wrote job 2026-12-07-am (Moon Garden Wildflowers), open for ChatGPT.
