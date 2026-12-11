@@ -1,0 +1,30 @@
+{
+  "comment": "Tripwire list for titles, descriptions, tags, and wording. A clean scan is not a legal clearance. Store Director still looks at the art.",
+  "terms": [
+    "disney",
+    "mickey mouse",
+    "minnie mouse",
+    "marvel",
+    "avengers",
+    "nike",
+    "adidas",
+    "hello kitty",
+    "pokemon",
+    "pikachu",
+    "barbie",
+    "star wars",
+    "harry potter",
+    "hogwarts",
+    "coca-cola",
+    "coca cola",
+    "taylor swift",
+    "beatles",
+    "winnie the pooh",
+    "snoopy",
+    "totoro",
+    "studio ghibli",
+    "baby yoda",
+    "grogu",
+    "stranger things"
+  ]
+}
