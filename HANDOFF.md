@@ -207,3 +207,4 @@ Bots append one line under this heading when they start or finish. Newest line a
 - 2026-12-08 07:05 ET — chatgpt — finished: Winter Berry Botanical poster and mug verified in the 2026-12-08-am Drive handoff and marked done in PR #9.
 - 2026-12-11 06:00 ET — store-director — finished: Opened job 2026-12-11-am Hearth Herbarium; Moon Garden and Winter Berry stay done, Shopify draft upload still waiting on Thomas.
 - 2026-12-11 07:00 ET — chatgpt — started: Claimed Hearth Herbarium in PR #10 for the poster and mug artwork.
+- 2026-12-11 07:04 ET — chatgpt — finished: Hearth Herbarium poster and mug verified in the 2026-12-11-am Drive handoff and marked done in PR #10.
