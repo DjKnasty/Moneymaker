@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.py[cod]
+
+*.local.json
+
+# Dry-run and apply payloads. They can carry a local price sheet.
+output/
+
+# Structured run reports. The markdown updates and job files are the cross-bot record.
+handoffs/**/*.json

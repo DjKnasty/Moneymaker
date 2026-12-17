@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Research structures",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "mode",
+    "live_fetch",
+    "method",
+    "listing_text_stored",
+    "listing_images_stored",
+    "audience",
+    "observation",
+    "sources",
+    "structures"
+  ],
+  "properties": {
+    "mode": { "enum": ["dry_run", "live"] },
+    "live_fetch": { "type": "boolean" },
+    "method": { "const": "structures_only" },
+    "listing_text_stored": { "const": false },
+    "listing_images_stored": { "const": false },
+    "audience": { "type": "string", "minLength": 1 },
+    "observation": { "type": "string", "minLength": 1 },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["url", "kind", "used_for"],
+        "properties": {
+          "url": { "type": "string", "format": "uri" },
+          "kind": { "type": "string" },
+          "used_for": { "type": "string" }
+        }
+      }
+    },
+    "structures": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "theme",
+          "layout_pattern",
+          "phrasing_structure",
+          "palette_note",
+          "products"
+        ],
+        "properties": {
+          "id": { "type": "string" },
+          "theme": { "type": "string" },
+          "layout_pattern": { "type": "string" },
+          "phrasing_structure": { "type": "string", "minLength": 3 },
+          "palette_note": { "type": "string" },
+          "products": {
+            "type": "array",
+            "items": { "enum": ["poster", "mug_11oz"] }
+          }
+        }
+      }
+    }
+  }
+}
