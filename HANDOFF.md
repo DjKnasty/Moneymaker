@@ -232,3 +232,4 @@ Bots append one line under this heading when they start or finish. Newest line a
 - 2026-12-17 21:05 ET — store-director — finished: Reviewed and passed 2026-12-12-pm Cottage Garden Bouquet; opened job 2026-12-17-pm Garden Songbirds; all five done jobs still waiting on Thomas for Printify-to-Shopify draft push.
 - 2026-12-17 22:00 ET — chatgpt — started: Claimed Garden Songbirds for the poster and mug wrap.
 - 2026-12-17 22:00 ET — chatgpt — paused: Two Garden Songbirds proofs failed species-detail review. No files uploaded; job remains in progress.
+- 2026-12-18 07:00 ET — chatgpt — finished: Verified Garden Songbirds poster, mug wrap, and manifest in the 2026-12-17-pm Drive handoff; job marked done.
