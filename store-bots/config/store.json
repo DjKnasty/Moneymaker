@@ -1,0 +1,30 @@
+{
+  "shop_subdomain": "bhaeqw-9z",
+  "shop_domain": "bhaeqw-9z.myshopify.com",
+  "fulfillment": "Printify",
+  "art_branding": "off",
+  "lines": {
+    "existing_celestial": {
+      "tag": "celestial-paintings",
+      "touch": "never"
+    },
+    "feel_good": {
+      "tag": "feel-good-prints"
+    }
+  },
+  "print_products": {
+    "poster": {
+      "printify_name": "Matte Vertical Posters",
+      "ratio": "2:3",
+      "width_px": 5400,
+      "height_px": 7200,
+      "smaller_same_ratio_allowed": true
+    },
+    "mug_11oz": {
+      "printify_name": "11oz mug",
+      "width_px": 2475,
+      "height_px": 1155,
+      "exact_size_required": true
+    }
+  }
+}
