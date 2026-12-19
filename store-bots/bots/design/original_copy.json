@@ -1,0 +1,27 @@
+{
+  "comment": "Original lines for the dry-run. A live design pass may replace a line. It still has to be original, logo-free, and free of the store name.",
+  "quiet-morning": {
+    "wording": "The morning can be gentle.",
+    "title": "The Morning Can Be Gentle",
+    "description": "A quiet line for a kitchen or a hallway. Printed when you order it, as a matte poster or on an 11oz mug.",
+    "style_notes": "Centered line, wide margins, warm off-white ground, one ink color. No border, no logo, no people, no characters."
+  },
+  "soft-landing": {
+    "wording": "Come in. The day can wait.",
+    "title": "Come In, The Day Can Wait",
+    "description": "Two short sentences for a hall or a reading chair. Printed when you order it, as a matte poster or on an 11oz mug.",
+    "style_notes": "Stacked sentences in the middle third, small type, clay and cream, no metallic effect, no logo."
+  },
+  "long-friendship": {
+    "wording": "We have time. That is the gift.",
+    "title": "We Have Time",
+    "description": "A plain line for a long friendship. Printed when you order it, as a matte poster or on an 11oz mug.",
+    "style_notes": "One line set low, empty space above it, ink on warm white. No figures of people and no logo."
+  },
+  "own-pace": {
+    "wording": "This season, grow at your own pace.",
+    "title": "Grow At Your Own Pace",
+    "description": "A season line with a simple stem. Printed when you order it, as a matte poster or on an 11oz mug.",
+    "style_notes": "Short line above a stem-and-leaf drawing. Leaf green and paper. The plant is not a character and there is no logo."
+  }
+}

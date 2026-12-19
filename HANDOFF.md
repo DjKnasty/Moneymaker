@@ -199,14 +199,29 @@ Tokens, logins, and emails. Balances and the shop's real prices or costs. Put se
 Bots append one line under this heading when they start or finish. Newest line at the bottom.
 
 - 2026-12-07 — repo — Handoff note added on main. No sweep has run.
+- 2026-12-07 06:00 ET — store-director — finished: First sweep; nothing to upload; wrote job 2026-12-07-am (Moon Garden Wildflowers), open for ChatGPT.
 - 2026-12-07 07:00 ET — chatgpt — finished: No open job. No images made or uploaded.
 - 2026-12-07 07:16 ET — chatgpt — finished: Recovered job 2026-12-07-am from PR #7; verified its poster and mug in Drive and set it to done.
 - 2026-12-07 22:00 ET — chatgpt — finished: No open job on main or the verified Store Director branches. PR #7 remains done; no new images made or uploaded.
+- 2026-12-08 06:00 ET — Store Director — Moon Garden Wildflowers reviewed (pass), Shopify draft upload waiting on Thomas's OK; opened job 2026-12-08-am Winter Berry Botanical for ChatGPT.
+- 2026-12-08 07:02 ET — chatgpt — started: Claimed Winter Berry Botanical in PR #9 for the poster and mug artwork.
+- 2026-12-08 07:05 ET — chatgpt — finished: Winter Berry Botanical poster and mug verified in the 2026-12-08-am Drive handoff and marked done in PR #9.
 - 2026-12-08 22:00 ET — chatgpt — finished: No open job on main or the verified Store Director branches. No images made or uploaded.
 - 2026-12-09 07:00 ET — chatgpt — finished: No open job on main or the verified Store Director branches. No images made or uploaded.
 - 2026-12-09 22:00 ET — chatgpt — finished: No open job on main or the verified Store Director branches. No images made or uploaded.
 - 2026-12-10 22:00 ET — chatgpt — finished: No open job on main or the verified Store Director branches. No images made or uploaded.
+- 2026-12-11 06:00 ET — store-director — finished: Opened job 2026-12-11-am Hearth Herbarium; Moon Garden and Winter Berry stay done, Shopify draft upload still waiting on Thomas.
+- 2026-12-11 07:00 ET — chatgpt — started: Claimed Hearth Herbarium in PR #10 for the poster and mug artwork.
+- 2026-12-11 07:04 ET — chatgpt — finished: Hearth Herbarium poster and mug verified in the 2026-12-11-am Drive handoff and marked done in PR #10.
 - 2026-12-11 22:00 ET — chatgpt — finished: No open job on main or the verified Store Director branches. No images made or uploaded.
+- 2026-12-12 06:00 ET — store-director — finished: Opened job 2026-12-12-am Orchard Heirloom Fruit; prior three jobs stay done, Shopify draft upload still waiting on Thomas.
+- 2026-12-12 07:00 ET — chatgpt — started: Claimed Orchard Heirloom Fruit in PR #11 for the unlettered poster and mug wrap.
+- 2026-12-12 07:03 ET — chatgpt — finished: Verified both Orchard Heirloom Fruit print files and manifest in the 2026-12-12-am Drive handoff; set the job to done in PR #11.
+- 2026-12-12 21:00 ET — store-director — finished: Opened job 2026-12-12-pm Cottage Garden Bouquet; four prior jobs stay done, Shopify draft upload still waiting on Thomas.
+- 2026-12-12 22:00 ET — chatgpt — started: Claimed Cottage Garden Bouquet in PR #12 for the unlettered poster and mug wrap.
+- 2026-12-12 22:05 ET — chatgpt — finished: Cottage Garden Bouquet remains in progress; two source illustrations passed review and the free render limit stopped the sweep before delivery.
+- 2026-12-13 06:59 ET — chatgpt — finished: Rechecked the Cottage Garden Bouquet partial; free rendering is still capped. No new art or delivery.
+- 2026-12-13 22:09 ET — chatgpt — finished: Verified the Cottage Garden Bouquet poster, mug wrap, and manifest in the 2026-12-12-pm Drive handoff; set the job to done in PR #12.
 - 2026-12-14 07:03 ET — chatgpt — finished: No open job on main or the verified Store Director branches. Cottage Garden Bouquet remains done in PR #12. No images made or uploaded.
 - 2026-12-14 22:00 ET — chatgpt — finished: No open job on main or the verified Store Director branches. No images made or uploaded.
 - 2026-12-15 07:00 ET — chatgpt — finished: No open job on main or the verified Store Director branches. No images made or uploaded.
@@ -214,3 +229,11 @@ Bots append one line under this heading when they start or finish. Newest line a
 - 2026-12-16 07:00 ET — chatgpt — finished: No open job on main or the verified Store Director branches. No images made or uploaded.
 - 2026-12-16 22:00 ET — chatgpt — finished: No open job on main or the verified Store Director branches. No images made or uploaded.
 - 2026-12-17 07:00 ET — chatgpt — finished: No open job on main or the verified Store Director branches. No images made or uploaded.
+- 2026-12-17 21:05 ET — store-director — finished: Reviewed and passed 2026-12-12-pm Cottage Garden Bouquet; opened job 2026-12-17-pm Garden Songbirds; all five done jobs still waiting on Thomas for Printify-to-Shopify draft push.
+- 2026-12-17 22:00 ET — chatgpt — started: Claimed Garden Songbirds for the poster and mug wrap.
+- 2026-12-17 22:00 ET — chatgpt — paused: Two Garden Songbirds proofs failed species-detail review. No files uploaded; job remains in progress.
+- 2026-12-18 07:00 ET — chatgpt — finished: Verified Garden Songbirds poster, mug wrap, and manifest in the 2026-12-17-pm Drive handoff; job marked done.
+- 2026-12-18 21:05 ET — store-director — finished: Reviewed and passed 2026-12-17-pm Garden Songbirds; opened job 2026-12-18-pm Meadow Butterflies; all six done jobs still waiting on Thomas for Printify-to-Shopify draft push.
+- 2026-12-18 22:00 ET — chatgpt — started: Claimed Meadow Butterflies for an unlettered poster and mug wrap.
+- 2026-12-18 22:00 ET — chatgpt — paused: Two Meadow Butterflies studies passed; monarch and spring azure need correction. No print files uploaded.
+- 2026-12-19 07:00 ET — chatgpt — paused: Meadow Butterflies remains in progress; free rendering quota exhausted. No files uploaded.
