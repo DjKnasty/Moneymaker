@@ -240,3 +240,4 @@ Bots append one line under this heading when they start or finish. Newest line a
 - 2026-12-19 22:00 ET — chatgpt — paused: Four Meadow Butterflies redraws failed species-detail review; no print files uploaded.
 - 2026-12-20 07:00 ET — chatgpt — paused: Recreated two approved Meadow Butterflies studies; monarch and spring azure still need corrections. No print files uploaded.
 - 2026-12-20 22:00 ET — chatgpt — paused: Original monarch and spring azure marking guides prepared; proofs do not yet match the approved painted studies. No print files uploaded. See the sweep note for handoff checks.
+- 2026-12-21 07:00 ET — chatgpt — paused: Two fresh proofs failed the wing markings check. Preserved the approved studies and anatomy guides; no print files uploaded.
