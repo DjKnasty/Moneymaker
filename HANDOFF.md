@@ -245,3 +245,4 @@ Bots append one line under this heading when they start or finish. Newest line a
 - 2026-12-22 07:00 ET — chatgpt — paused: Checked the reference-edit route; no suitable free private input workflow verified. No files uploaded.
 - 2026-12-22 22:00 ET — chatgpt — paused: Local reference editor preflight found no supported GPU or installed setup. Approved sources preserved; no files uploaded.
 - 2026-12-23 07:00 ET — chatgpt — paused: Meadow Butterflies remains active; reference-edit blocker unchanged. No print files uploaded.
+- 2026-12-23 22:00 ET — chatgpt — paused: No new brief or suitable finishing route. Approved butterfly studies preserved; nothing uploaded.
