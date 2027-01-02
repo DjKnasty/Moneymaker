@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Design output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "mode",
+    "role",
+    "logo",
+    "branding",
+    "checks_passed",
+    "source_research",
+    "designs",
+    "problems",
+    "items",
+    "note"
+  ],
+  "properties": {
+    "mode": { "enum": ["dry_run", "live"] },
+    "role": { "enum": ["next_job", "incoming"] },
+    "logo": { "const": false },
+    "branding": { "const": "none" },
+    "checks_passed": { "type": "boolean" },
+    "source_research": { "type": ["string", "null"] },
+    "problems": { "type": "array", "items": { "type": "string" } },
+    "items": { "type": "array" },
+    "note": { "type": "string" },
+    "designs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "structure_id",
+          "product",
+          "title",
+          "original_wording",
+          "description",
+          "tags",
+          "style_notes",
+          "logo",
+          "branding",
+          "sku",
+          "print_file"
+        ],
+        "properties": {
+          "id": { "type": "string" },
+          "structure_id": { "type": "string" },
+          "product": { "enum": ["poster", "mug_11oz"] },
+          "title": { "type": "string", "minLength": 1 },
+          "original_wording": { "type": "string", "minLength": 1 },
+          "description": { "type": "string", "minLength": 1 },
+          "tags": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+          "style_notes": { "type": "string" },
+          "logo": { "const": false },
+          "branding": { "const": "none" },
+          "sku": { "type": "string" },
+          "print_file": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["width_px", "height_px", "ratio", "smaller_same_ratio_allowed"],
+            "properties": {
+              "width_px": { "type": "integer", "minimum": 1 },
+              "height_px": { "type": "integer", "minimum": 1 },
+              "ratio": { "type": "string" },
+              "smaller_same_ratio_allowed": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    }
+  }
+}
